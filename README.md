@@ -18,8 +18,13 @@ cd local-code-mentor
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+```
 
-##Exemples d'utilisation :
+## Exemples d'utilisation :
 ```bash
+# Faire une revue du code
 python3 mentor.py mentor.py --mode review
+
+# Obtenir une explication pedagogique
 python3 mentor.py mentor.py --mode explain --model qwen/qwen3.5-9b
+```
